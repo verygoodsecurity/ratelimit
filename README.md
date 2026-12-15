@@ -1274,3 +1274,4 @@ In the envoy config use, add the `transport_socket` section to the ratelimit ser
   We have the IRC/XMPP gateways enabled if you prefer either of those. Once an account is created,
   connection instructions for IRC/XMPP can be found [here](https://envoyproxy.slack.com/account/gateways).
   The `#ratelimit-users` channel is used for discussions about the ratelimit service.
+
